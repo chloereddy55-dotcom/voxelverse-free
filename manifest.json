@@ -1,0 +1,10 @@
+{
+  "name": "VoxelVerse Free Lyrics Visualizer",
+  "short_name": "VoxelVerse",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080914",
+  "theme_color": "#080914",
+  "description": "A free floating neon lyrics and music visualizer prototype.",
+  "icons": []
+}
